@@ -1,0 +1,56 @@
+﻿Column_name,Data_type,Description
+month,numeric,month (1-12)
+day,numeric,day of month (1-31)
+year,numeric,year (2022-2024)
+day_of_year,numeric,calendar day of year (1-365)
+date,date,date in format month/day/year
+type_of_site,categorical,"category of site, one of bosque, agricola, ganadera, arida"
+zone,categorical,area on Santa Cruz where data were collected
+latitude,numeric,decimal degrees latitude
+longitude,numeric,decimal degrees longitude
+elevation,numeric,elevation in m
+net_no,numeric,number of nets placed that day
+bander_id,categorical,initials of the person who collected data
+band,categorical,unique code given to each bird
+species,categorical,species ID code
+sex,categorical,"sex (M = male, F = female, U = unknown, J = juvenile)"
+tarsus,numeric,tarsus length (mm)
+mass,numeric,mass (g)
+pox_iur,categorical,disease status (I = infected; R = recovered; U = uninfected)
+pox_scale,categorical,pox infection scale for symptomatic birds (A = light infection - D = severe infection)
+pox_size_lesion,numeric,size of largest lesion in mm
+taxon,categorical,scientific name of bird
+recaptured,binary,"1 = already banded, 0 = bird captured unbanded"
+habitat,categorical,"habitat of site, one of arid, natural, fruit_vegetable, coffee, or pasture"
+shannons,numeric,daily Shannon's diversity index for the site
+operating_hours,numeric,number of hours nets were open
+net_hours,numeric,operating hours * number of nets
+total_daily_caps,numeric,total number of bird captures for the day
+bird_dens,numeric,birds per net hour
+banded,binary,"1 = banded, 0 = bird not banded"
+year_month,date,the month and year that the bird was captured 
+year_week,date,the week of year that the bird was captured
+inf_stat,binary,0 = not symptomatic; 1 = symptomatic
+smis,numeric,species-specific tarsus-mass regression coefficient following Peig and Green 2009
+meant,numeric,species-specific mean tarsus length
+condition,numeric,individual body condition
+week_precip,numeric,cumulative weekly precipitation (mm)
+precipl2,numeric,"precipitation lagged by two weeks (i.e., the cumulative weekly precipitation two weeks prior to this sampling date)"
+precipl4,numeric,precipitation lagged by four weeks
+precipl6,numeric,precipitation lagged by six weeks
+precipl8,numeric,precipitation lagged by eight weeks
+precipl10,numeric,precipitation lagged by ten weeks
+mean_air_temp,numeric,daily mean air temperature at Charles Darwin Research Station (C)
+humidity,numeric,daily mean humidity at Charles Darwin Research Station (percent)
+precipitation,numeric,daily precipitation (mm)
+templ2,numeric,daily  air temperature lagged by two weeks (C)
+templ4,numeric,daily air temperature lagged by four weeks (C)
+templ6,numeric,daily air temperature lagged by six weeks (C)
+templ8,numeric,daily air temperature lagged by eight weeks (C)
+templ10,numeric,daily air temperature lagged by ten weeks (C)
+humidityl2,numeric,daily humdity lagged by two weeks (%)
+humidityl4,numeric,daily humdity lagged by four weeks (%)
+humidityl6,numeric,daily humdity lagged by six weeks (%)
+humidityl8,numeric,daily humdity lagged by eight weeks (%)
+humidityl10,numeric,daily humdity lagged by ten weeks (%)
+site_numeric,categorical,"sampling site (1-18, anonymized to protect landowner privacy)"
