@@ -6,50 +6,16 @@
 .RData
 .RDataTmp
 
-# User-specific files
+.Rproj.user
 .Ruserdata
 
-# Example code in package build process
-*-Ex.R
+# Data to keep anonymous
+input_data/
+formatted_data/combined_2022_2023_finch.csv
+scripts/0_map_of_study.R
+scripts/1_format_compile_data.R
+scripts/1b_add_climate_data.R
+scripts/5_sem_bird_condition.R
 
-# Output files from R CMD build
-/*.tar.gz
-
-# Output files from R CMD check
-/*.Rcheck/
-
-# RStudio files
-.Rproj.user/
-
-# produced vignettes
-vignettes/*.html
-vignettes/*.pdf
-
-# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
-.httr-oauth
-
-# knitr and R markdown default cache directories
-*_cache/
-/cache/
-
-# Temporary files created by R markdown
-*.utf8.md
-*.knit.md
-
-# R Environment Variables
-.Renviron
-.env
-
-# pkgdown site
-docs/
-
-# translation temp files
-po/*~
-
-# RStudio Connect folder
-rsconnect/
-
-# compiled code 
-src/*.o
-src/*.so
-src/*.dll
+# R stuff
+.DS_Store
